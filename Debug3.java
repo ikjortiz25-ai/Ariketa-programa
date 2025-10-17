@@ -36,10 +36,10 @@ public class Debug3 {
 					emaitza = oper1 + oper2;
 					System.out.println("Emaitza = " + emaitza);
 				} else if (aukera == 2) {
-					oper1 = oper1 - oper2;
+					emaitza = oper1 - oper2;
 					System.out.println("Emaitza = " + emaitza);
 				} else if (aukera == 4) {
-					if (oper2 == 1) {
+					if (oper2 == 0) {
 						System.out.println("0 bidez ezin da zatitu");
 						emaitza = 0; 
 					} else {
@@ -50,10 +50,9 @@ public class Debug3 {
 					emaitza = oper1 * oper2;
 					System.out.println("Emaitza = " + emaitza);
 				} else if (aukera == 5) {
-					emaitza = oper1 % oper1;
+					emaitza = oper1 % oper2;
 					System.out.println("Emaitza = " + emaitza);
 				}
-				aukera++;
 			}
 
 		} while (aukera != 6);
